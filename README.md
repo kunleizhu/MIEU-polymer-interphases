@@ -1,6 +1,6 @@
 # Source code and records for Figs. 1–5 and the MIEU-PEO/Li-001 example
 
-This repository accompanies the manuscript *Making polymer–electrolyte interphases of batteries machine-readable: large language models from fragmented evidence to closed-loop discovery* by Tao Li and Kunlei Zhu (Applied Energy, manuscript APEN-D-26-27263). It contains the Python scripts that generate Figs. 1–5 and the graphical abstract, the rendered figures and graphical abstract, the machine-readable record of the worked example MIEU-PEO/Li-001, and the cross-study comparison records of Supplementary Note S3 (Tables S3 and S4).
+It contains the Python scripts that generate Figs. 1–5 and the graphical abstract, the rendered figures and graphical abstract, the machine-readable record of the worked example MIEU-PEO/Li-001, and the cross-study comparison records of Supplementary Note S3 (Tables S3 and S4).
 
 ## Layout
 
