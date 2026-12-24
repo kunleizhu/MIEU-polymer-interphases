@@ -58,4 +58,4 @@ The two CSV files in `data/` reproduce Supplementary Tables S3 and S4: the recor
 
 ## Licence and citation
 
-No experimental datasets were generated in this work. If you use these scripts or records, please cite the article and the archived release of this repository (Zenodo, DOI: ). The repository is available at https:.
+No experimental datasets were generated in this work. If you use these scripts or records, please cite the article and the archived release of this repository (Zenodo, DOI 10.5281/zenodo.25571146). The repository is available at https://github.com/kunleizhu/MIEU-polymer-interphases.
